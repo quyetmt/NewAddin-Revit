@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>WpfControlAddin</Name>
+		<Assembly>WpfControlAddin.dll</Assembly>
+		<AddInId>0CAB97E7-087E-40D3-9D7B-13B0FCBB1299</AddInId>
+		<FullClassName>WpfControlAddin.app</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<VendorDescription>Autodesk, subscription.autodesk.com</VendorDescription>
+	</AddIn>
+</RevitAddIns>
